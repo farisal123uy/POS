@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="790" viewBox="0 0 440 790">
+  <defs>
+    <pattern id="bars" width="8" height="46" patternUnits="userSpaceOnUse"><path d="M1 0v46M4 0v46" stroke="#74625f" stroke-width="2"/></pattern>
+    <pattern id="brand" width="610" height="454" patternUnits="userSpaceOnUse" patternTransform="rotate(-18)">
+      <g font-family="Arial, sans-serif" font-size="66" letter-spacing="-3" fill="#74625f">
+        <text x="0" y="61">CALCR</text><text x="230" y="61" font-weight="900" fill="#53513a">CALCR</text><text x="470" y="61">CALCR</text>
+        <text x="-95" y="131" font-weight="900">CALCR</text><text x="115" y="131" fill="none" stroke="#74625f" stroke-width="2" font-weight="900">CALCR</text><text x="350" y="131" fill="none" stroke="#653c35" stroke-width="2" font-weight="900">CALCR</text>
+        <text x="-15" y="204" font-size="76" font-weight="900" fill="#53513a">CALCR</text><text x="250" y="204" font-weight="900">CALCR</text><text x="455" y="204" font-weight="900">CALCR</text>
+        <text x="-65" y="280">CALCR</text><text x="360" y="280" font-weight="900">CALCR</text>
+        <rect x="171" y="232" width="160" height="41" fill="url(#bars)"/><text x="180" y="296" font-size="18" letter-spacing="9">CALCR</text>
+        <text x="-10" y="364" fill="none" stroke="#653c35" stroke-width="2" font-weight="900">CALCR</text><text x="220" y="364" font-weight="900">CALCR</text><text x="445" y="364" fill="none" stroke="#53513a" stroke-width="2">CALCR</text>
+        <rect x="-50" y="389" width="105" height="40" fill="url(#bars)"/><text x="75" y="435" font-weight="900">CALCR</text><text x="310" y="435" font-size="77" font-weight="900">CALCR</text>
+      </g>
+    </pattern>
+  </defs>
+  <path fill="#231714" d="M0 0h440v790H0z"/>
+  <path fill="url(#brand)" opacity=".46" d="M0 0h440v790H0z"/>
+</svg>
